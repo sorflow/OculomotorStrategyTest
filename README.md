@@ -1,6 +1,6 @@
 # OculomotorStrategyToolkit
 
-A MATLAB toolkit for quantifying compensatory eye movement strategies in participants with simulated central vision loss (scotoma).
+Heres my version of Dr. Mangilia's source code with everything cited for non-programmers to understand, this code is very complex so I made an understandable version of what everything does. MATLAB toolkit for quantifying compensatory eye movement strategies in participants with simulated central vision loss (scotoma).
 
 **Based on:**
 > Maniglia, M., Visscher, K. M., & Seitz, A. R. (2020). A method to characterize compensatory oculomotor strategies following simulated central vision loss. *Journal of Vision*, 20(9), 15. https://doi.org/10.1167/jov.20.9.15
